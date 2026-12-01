@@ -1,0 +1,21 @@
+# Claim blocks a player starts with the first time the plugin sees them
+starting-claim-blocks: 500
+
+# Smallest allowed claim side length (a 5 means at least 5x5)
+min-claim-size: 5
+
+# Max number of claims one player can own (0 = unlimited)
+max-claims-per-player: 5
+
+# Give claim blocks back when a claim is deleted
+refund-on-delete: true
+
+# Nobody can claim (or expand a claim) within this many blocks of the world spawn (0 = off)
+spawn-buffer-radius: 2000
+
+# Worlds where claiming is allowed (use the world folder names)
+enabled-worlds:
+  - world
+
+# How long the glowing claim border stays visible, in seconds
+border-seconds: 15
