@@ -1,0 +1,11 @@
+# Claim blocks a player starts with the first time the plugin sees them
+starting-claim-blocks: 100
+
+# Smallest allowed claim side length (a 5 means at least 5x5)
+min-claim-size: 5
+
+# Max number of claims one player can own (0 = unlimited)
+max-claims-per-player: 5
+
+# Give claim blocks back when a claim is deleted
+refund-on-delete: true
