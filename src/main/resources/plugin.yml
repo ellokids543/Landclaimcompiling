@@ -1,0 +1,14 @@
+name: TerraGen
+version: 1.0
+main: com.terragen.TerraGenPlugin
+load: STARTUP
+description: Custom terrain, biomes and trees world generator for 1.12.2
+commands:
+  terrain:
+    description: TerraGen world tools
+    usage: /terrain <create|tp|biome|list>
+    permission: terragen.admin
+permissions:
+  terragen.admin:
+    description: Use /terrain
+    default: op

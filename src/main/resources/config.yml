@@ -1,0 +1,15 @@
+# TerraGen settings.
+# IMPORTANT: change these BEFORE a world is generated. Chunks that already exist keep
+# their old shape, so changing terrain values later creates seams at the border.
+
+terrain:
+  height-scale: 1.0        # 0.5 = flatter, 1.5 = more dramatic (0.3 - 2.0)
+  horizontal-scale: 1.0    # bigger = wider biomes and features (0.4 - 3.0)
+  floating-islands: true
+  island-base-y: 150       # rough altitude of floating islands
+  caves: true
+
+generation:
+  tree-density: 1.0        # 0 = no trees, 2 = twice as many (0 - 3)
+  decorations: true        # grass, flowers, mushrooms, cacti, dead bushes
+  ores: true
